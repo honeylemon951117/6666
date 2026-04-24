@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>台中意 (Taichung-E) | Cinematic Gastronomy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&amp;family=Be+Vietnam+Pro:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#1b1b1b",
+                        "error-container": "#93000a",
+                        "surface-tint": "#ffb4aa",
+                        "secondary": "#c6c6c7",
+                        "on-primary-fixed": "#410001",
+                        "inverse-primary": "#c0000d",
+                        "on-background": "#e2e2e2",
+                        "tertiary-container": "#737272",
+                        "on-tertiary-container": "#fbf8f7",
+                        "primary-fixed-dim": "#ffb4aa",
+                        "on-tertiary": "#313030",
+                        "on-secondary-fixed-variant": "#454747",
+                        "outline-variant": "#5f3f3b",
+                        "tertiary-fixed": "#e5e2e1",
+                        "surface-variant": "#353535",
+                        "error": "#ffb4ab",
+                        "background": "#131313",
+                        "on-error": "#690005",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "surface-container-highest": "#353535",
+                        "on-primary-container": "#fff7f6",
+                        "on-surface": "#e2e2e2",
+                        "on-primary": "#690003",
+                        "secondary-container": "#454747",
+                        "inverse-on-surface": "#303030",
+                        "secondary-fixed": "#e2e2e2",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "primary-container": "#e60012",
+                        "surface-container": "#1f1f1f",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary": "#2f3131",
+                        "primary-fixed": "#ffdad5",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "surface-dim": "#131313",
+                        "inverse-surface": "#e2e2e2",
+                        "on-surface-variant": "#e9bcb6",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "tertiary": "#c8c6c5",
+                        "on-secondary-container": "#b4b5b5",
+                        "on-primary-fixed-variant": "#930007",
+                        "outline": "#af8782",
+                        "surface": "#131313",
+                        "surface-bright": "#393939",
+                        "surface-container-high": "#2a2a2a",
+                        "primary": "#ffb4aa",
+                        "surface-container-lowest": "#0e0e0e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "32px",
+                        "margin-page": "5vw",
+                        "stack-xl": "120px",
+                        "stack-lg": "64px",
+                        "stack-sm": "16px",
+                        "gutter-grid": "32px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Be Vietnam Pro", "sans-serif"],
+                        "headline-lg": ["Noto Serif TC", "serif"],
+                        "body-lg": ["Be Vietnam Pro", "sans-serif"],
+                        "headline-md": ["Noto Serif TC", "serif"],
+                        "headline-xl": ["Noto Serif TC", "serif"],
+                        "label-caps": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "500"}],
+                        "headline-xl": ["80px", {"lineHeight": "96px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .exhibit-card:hover .zoom-img {
+            transform: scale(1.05);
+        }
+        .text-vertical {
+            writing-mode: vertical-rl;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 border-b border-white/10 bg-black/95 backdrop-blur-sm flex justify-between items-center px-12 h-24 w-full">
+<div class="text-2xl font-bold tracking-tighter text-red-600 font-headline-md">台中意 (Taichung-E)</div>
+<div class="hidden md:flex gap-12 font-serif tracking-widest text-sm uppercase">
+<a class="text-red-600 border-b border-red-600 pb-1 hover:text-white transition-all duration-300" href="#gallery">Gallery</a>
+<a class="text-white/60 hover:text-white transition-all duration-300" href="#discovery">Discovery</a>
+<a class="text-white/60 hover:text-white transition-all duration-300" href="#signatures">Signatures</a>
+<a class="text-white/60 hover:text-white transition-all duration-300" href="#about">About</a>
+</div>
+<div class="flex items-center gap-6 text-white/60">
+<span class="material-symbols-outlined cursor-pointer hover:text-red-600 transition-colors">location_on</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-red-600 transition-colors">menu</span>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Taichung Night" class="w-full h-full object-cover opacity-40" data-alt="cinematic night view of Taichung city skyline with vibrant light trails and moody dark atmosphere, urban gastronomy aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdSxSvD0Azc7jEOKm0GdZMngi5RqDPkN5ZgDJ2UNYdi_xE0qxfs6SwrM_3_S7aSaQYQUtfkEiVXR7hTkLS7KWi5bKLIudyOWJTWdF-5Z-yCxQ0WG2yHYAw9T2_NEiFOXmpAyR50s4vNREXsjLGXQdZyzjn7hnVMGCl-JBlz-5aG_sLNOMQcTJ6Cdllwqimocc9E4wniASK0p-RkseqgQy8HXIHm5I8INzGRbiE1uFLlC-RjvjiMQGQC4UuYTnyu78WaATfQ4X3VY8"/>
+</div>
+<div class="relative z-10 text-center px-margin-page">
+<span class="font-label-caps text-primary tracking-[0.4em] mb-stack-sm block">CINEMATIC GASTRONOMY</span>
+<h1 class="font-headline-xl text-white mb-stack-md leading-none">
+                台中意 <br/>
+<span class="text-red-600 italic">Taichung-E</span>
+</h1>
+<p class="font-body-lg text-secondary max-w-2xl mx-auto mb-stack-lg leading-relaxed">
+                這裡不只是地圖，而是味覺的攝影集。從第二市場的晨間記憶到逢甲夜市的霓虹流光，我們捕捉台中最前衛的食味瞬間。
+            </p>
+<div class="flex gap-gutter-grid justify-center">
+<a href="#gallery" class="inline-block bg-primary-container text-white px-10 py-4 font-label-caps transition-all active:scale-95 hover:bg-white hover:text-black text-center">
+                    探索影像
+                </a>
+</div>
+</div>
+</header>
+<!-- Food Gallery (Exhibits) -->
+<section class="py-stack-xl px-margin-page" id="gallery">
+<div class="mb-stack-lg flex justify-between items-end">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-white mb-4">影像食譜</h2>
+<div class="h-1 w-24 bg-red-600"></div>
+</div>
+<p class="font-label-caps text-secondary">GALLERY 01 / 10</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-grid">
+<!-- Item 1: Sun Cake (Asymmetric large) -->
+<div class="md:col-span-8 exhibit-card relative overflow-hidden group cursor-pointer">
+<div class="aspect-video overflow-hidden">
+<img alt="Sun Cake" class="zoom-img w-full h-full object-cover transition-transform duration-700" data-alt="extreme close-up of a traditional Taichung sun cake showing delicate flaky pastry layers on a dark slate background, warm dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4zho5tL6i8ffkW9LhZey1c5BtONGfqR84csbIQYmeUzEVEYLWMnhzIWy3UoxEgnL5JAJodQ5ovlku_fIcHb3jp28ki2y4kel31G8aeJkV2pL1kxWhGAukFEDEmFcsJ1brMEFYA2_Kwlc-O_TcDBYoy682O0nl__S8y4ke0QorbduRuGeg92ksKOk9Xz6tzIwVVFuleW2oJpoOdFmHjVSIP5f3cduCbp2K4lKc-19ws3e2eLw4wkaEHwxfqjeQ8iZYKcQ7heXYlsU"/>
+</div>
+<div class="absolute bottom-8 left-8 text-white opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+<h3 class="font-headline-md text-red-600 mb-2">太陽餅</h3>
+<p class="font-body-md text-white/80">層疊的麥芽甜意，如夕陽餘暉般在舌尖散開。</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="md:col-span-4 exhibit-card relative overflow-hidden group cursor-pointer">
+<div class="aspect-square overflow-hidden">
+<img alt="Fine Dining" class="zoom-img w-full h-full object-cover transition-transform duration-700" data-alt="gourmet plated dish with vibrant vegetable reductions and edible flowers, minimalist fine dining plating on black ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzDCIEbNgJSI0CK4hpuWxjm5CHKxRaA1i3y9u9OGXjIf6JzMjck3KAdBY7Ev1IMqh8YXlGRQKd1N4F-2huKBMYvriUyIf-OS8WGEhPhCYZY-HiuUbmUs6y98maRyvt01aFA6nOlzOBSBCY6u40ss78PVufNhnE3eIbHdeKwFLBYmrsFjPxhum2h2hmCLEiZqstNfNk-M_n2w18qkp70-7TrCdbY2BrGPcelwZgE-XCSwQV8bexR-GedMh_GC9G4zEPSdJYGwBYAqE"/>
+</div>
+<div class="absolute bottom-8 left-8 text-white opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+<h3 class="font-headline-md text-red-600 mb-2">現代法餐</h3>
+<p class="font-body-md text-white/80">城市西區的創意融合。</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="md:col-span-4 exhibit-card relative overflow-hidden group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden">
+<img alt="Second Market" class="zoom-img w-full h-full object-cover transition-transform duration-700" data-alt="traditional Taiwanese braised pork rice bowl with steam rising, rustic market atmosphere, rich dark sauce textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBy9DvDWhwW99WV7E5Tq-z0DtNukHhygnanvE1n6kRlB07T0b3BFKXKzvIfvgcuQYLYrDxCEWiFRQZsio8WtaSoV0xYk193zbNw9uRkyuqtRdvlCz7JNPkzwANMX2xCbIxySjoBfHu8o0M95ATetrkVzO9-hvPP2t1sWUPuXIIzNFlv5PDna5z7LumFLf476Um855qI-LiKlD_sB8pHnvRM4NTShs5nwXVuekCtOVxK33qymNjEDVIXDsDFk0bP8xW7h6teX94bzL0"/>
+</div>
+<div class="absolute bottom-8 left-8 text-white opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+<h3 class="font-headline-md text-red-600 mb-2">第二市場・肉燥飯</h3>
+<p class="font-body-md text-white/80">百年市場的靈魂底蘊。</p>
+</div>
+</div>
+<!-- Item 4 (Shifted grid) -->
+<div class="md:col-span-4 exhibit-card relative overflow-hidden group cursor-pointer md:mt-24">
+<div class="aspect-[3/4] overflow-hidden">
+<img alt="Tea Culture" class="zoom-img w-full h-full object-cover transition-transform duration-700" data-alt="chilled pearl milk tea in a tall glass with condensation, black tea and white milk marble effect, minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD61mTN-aB7ITmbBxEbzMoHhvQ07u31Vi4fuHGzq_srSAIFMAM15iKNeDOf8WgBMIIvnap8_MthKwHTZYZgdVFxLqqOp1fJfcFcFroaKq3qy2-cmksL2LbJQ4kdj78KQgcqjqRsVt-3psoCpqt0y5qMwe2poMn8EgDDxFw35xtPOQL1db7iklrfOOc6Eugr0xfDqqUfBXQwKM93_m6QqmceIwwrOkwpdivbw8vztcW7C0imIVxkihyKudnKp2me5uDdFxKKignXVaY"/>
+</div>
+<div class="absolute bottom-8 left-8 text-white opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+<h3 class="font-headline-md text-red-600 mb-2">泡沫紅茶</h3>
+<p class="font-body-md text-white/80">珍奶發源地，春水流轉的優雅。</p>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="md:col-span-4 exhibit-card relative overflow-hidden group cursor-pointer">
+<div class="aspect-square overflow-hidden">
+<img alt="Street Food" class="zoom-img w-full h-full object-cover transition-transform duration-700" data-alt="crispy deep fried sweet potato balls with golden texture, neon night market lighting in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcpLHVvSF8P8zSzhBUPjiHUpdAT1-z3pgTzm2uIpFG9idnmvJdQN9fCOY2r0n4LrhKccT-qR2tI-mEkIZEZJKlnboNm5jcK-betoovZrYPwWGJV_v66N9dx_dkHZqVb6_K2LNyp7ma4Vf9ZSNuKrOV7eHKiQfZ91VHBW9fQW22ROkH28FnT3jLqWOO6cCTC-7chSydQlusTQP4a9DwQfrZ1QAc2gdvDmGIg9QoECjiZZ_g7VSnILfXfdXkcZw8CfQ8uRLaGv8N0Vc"/>
+</div>
+<div class="absolute bottom-8 left-8 text-white opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+<h3 class="font-headline-md text-red-600 mb-2">地瓜球</h3>
+<p class="font-body-md text-white/80">逢甲夜市的躍動節奏。</p>
+</div>
+</div>
+<!-- More gallery items placeholder -->
+<div class="md:col-span-6 exhibit-card relative overflow-hidden group cursor-pointer">
+<div class="aspect-video overflow-hidden">
+<img alt="Noodles" class="zoom-img w-full h-full object-cover transition-transform duration-700" data-alt="traditional Taiwanese thick noodle soup with green vegetables in a ceramic bowl, moody high contrast lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4sA9453N6IrgQg0XyVJ_o2r-b1QZn7-GJii8YeKSNzM0Qy4OjU1sjnic9F6OADx0RedMIo5x5NvZCDsTOJ26SzHGxTyGN7uOW8I6fOr_g0igXYJknqClaQP2C9jrItAjX8C24FOYnZqwwHT9an0LAOcWWhd1t8duFaVpuBOCe8jSuPrNx8ZSZdvCuPxn9ReTRuQLvBuPGyrVAIdTqt7uH58q25ldGfoBljx2z_nN5D_mr85hWKC9eG-zoUB29AdJSSb7Jpp5Num4"/>
+</div>
+<div class="absolute bottom-8 left-8 text-white opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+<h3 class="font-headline-md text-red-600 mb-2">大麵羹</h3>
+<p class="font-body-md text-white/80">台中限定的濃郁晨光。</p>
+</div>
+</div>
+<div class="md:col-span-6 exhibit-card relative overflow-hidden group cursor-pointer">
+<div class="aspect-video overflow-hidden">
+<img alt="Shaved Ice" class="zoom-img w-full h-full object-cover transition-transform duration-700" data-alt="towering Japanese style shaved ice with fruit toppings and syrup, modern dessert presentation on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBneNWWd91ff39LotR2AjwBJLruez9lRcf-JwXma46kJokv2wEG02OAfaO7n0gFQx3Dchggd6WSjPnasu0O95QswU2-_4MW_EdN3EkhWyw3-MkJik7TUfnIoLejNyiPw1KsUVjFKpzPC1gT3OVRjGh9ESzJdcjA1qt7dRJ55LiYr-TKVwBQTs9tR8OJ82R6Zq2KymK5GdZ-BPD1Sm6PBisUSO8IdH71GJW2yIlNFftOmJLL8hChBz70PF1OTV9eLni5K47AXka_18"/>
+</div>
+<div class="absolute bottom-8 left-8 text-white opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+<h3 class="font-headline-md text-red-600 mb-2">蔴薏冰</h3>
+<p class="font-body-md text-white/80">夏日南屯的微苦清香。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Signature Features -->
+<section class="bg-surface-container-low py-stack-xl relative overflow-hidden" id="signatures">
+<div class="absolute -right-20 top-0 opacity-10 font-headline-xl text-[20rem] text-red-600 select-none pointer-events-none text-vertical">
+            TAICHUNG
+        </div>
+<div class="px-margin-page grid grid-cols-1 md:grid-cols-12 gap-stack-lg relative z-10">
+<div class="md:col-span-5">
+<h2 class="font-headline-xl text-white mb-stack-md">城市<br/><span class="text-red-600">靈魂</span></h2>
+<p class="font-body-lg text-secondary leading-relaxed mb-stack-md">
+                    台中的飲食文化是一場不斷演進的劇場。從茶館的優雅談話，到大麵羹的草根韌性，每一道菜都是這座城市的情書。
+                </p>
+<div class="space-y-8">
+<div class="border-l-2 border-red-600 pl-6">
+<h4 class="font-headline-md text-white mb-2">茶文化復興</h4>
+<p class="font-body-md text-white/60">我們重新定義了坐下來喝一杯茶的藝術，讓傳統在現代美學中重生。</p>
+</div>
+<div class="border-l-2 border-white/20 pl-6">
+<h4 class="font-headline-md text-white mb-2">清晨的味道</h4>
+<p class="font-body-md text-white/60">在太陽升起前，第二市場的蒸氣已經開始訴說百年的故事。</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-7 grid grid-cols-2 gap-gutter-grid">
+<div class="pt-24">
+<img alt="Atmosphere" class="w-full h-[500px] object-cover" data-alt="interior of a modern minimalist tea house in Taichung with wooden accents and dramatic shadows, cinematic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGyrGN9CnN_lPy9KJSCLZXpKs1RLAINPVUtUuGsFxzCJTQsTWj4o1klgQ6Jy4rxgIrUVZ2rW1Gr1qIW7jDuPp8VTl_O39GyuayO6zYBypyfoZl_2dx6Xp5pIk7ILVmvkV9ozcrIy_ykXnmIzaih2HN9bav8eLDOAuusFOvOAwEUheA3kKusEu12ub8OsqCWasVnAe2fw6n9XKymci5rIUfSrZcvJuC49SvqeAJuXN-XR1tHkfdfM1lOohwSjXyoHSff38stVmlurs"/>
+</div>
+<div>
+<img alt="Dining" class="w-full h-[500px] object-cover" data-alt="abstract shot of steam from a street food stall in Taichung at night, glowing red neon signs in the blurry distance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzpzGvH51-tj7W7snVHskoRE-9B7ij3iV2PfNoxSnh1W-WebhDfKj-T0nX46lZcj72nFiSGR45QRShG4K6jVO_1yWDu39TYEPjgCRWbo-JF8yzMvXwzcj8Kn6hmz0iLs-qmcFva9-GhPM0JJIRgBc5BpdqCAYHldlSXYDYbThDv1WX8Rkjy1pn7oq9stPlfnl9_MsQnMM08AWSyU_2KCVGF9OXJZMhNvKsrmsuR9_eVPOVZcwCizYtALecoBz5axGjj4NMrAIckRM"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Discovery Map -->
+<section class="py-stack-xl px-margin-page bg-background" id="discovery">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-lg text-white mb-4">味覺坐標</h2>
+<p class="font-label-caps text-red-600">COORD: 24.1477° N, 120.6736° E</p>
+</div>
+<div class="relative w-full h-[600px] bg-surface-container overflow-hidden group">
+<div class="absolute inset-0 grayscale opacity-40 hover:opacity-100 transition-opacity duration-700">
+<!-- Map Placeholder with data-location -->
+<div class="w-full h-full bg-[#1a1a1a] flex items-center justify-center relative">
+<img alt="Map Background" class="absolute inset-0 w-full h-full object-cover mix-blend-overlay" data-location="Taichung" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjpt0x-Abg_o9mNi2iY-W7SWewrzkSL1kLwb30Unkx0CDH4eVd93x-vZmeC2VsK4YR5Xyg_p3uu_BdD5iYSpXIoTYy3IeZ03QO35MQZ4p8Q1SYB1H02UeO4LvN15VW4aIVMRXIXqoD4kEhhRjiLxrDac0U0ZGFAWI9_RZy98AUHAzPLNSh-LmETjCpjpmZC3J6WVPe0tBK9p3SoUdrA-TShB_K_VcCDLxSSdPlgDA8EXLM0892lrvfdJl8_hT0xCY1CIupxECiF88"/>
+<div class="absolute top-1/4 left-1/3 w-4 h-4 bg-red-600 rounded-full animate-ping"></div>
+<div class="absolute top-1/4 left-1/3 w-4 h-4 bg-red-600 rounded-full"></div>
+<div class="absolute top-2/3 right-1/4 w-4 h-4 bg-red-600 rounded-full animate-ping"></div>
+<div class="absolute top-2/3 right-1/4 w-4 h-4 bg-red-600 rounded-full"></div>
+<span class="font-headline-md text-white/20 tracking-widest uppercase">Discovery Map</span>
+</div>
+</div>
+<!-- Map Overlay Info -->
+<div class="absolute bottom-12 right-12 bg-black/80 backdrop-blur-md p-8 border border-white/10 max-w-sm">
+<h4 class="font-headline-md text-red-600 mb-4">今日推薦</h4>
+<ul class="space-y-4">
+<li class="flex justify-between items-center border-b border-white/5 pb-2">
+<span class="text-white">國家歌劇院特區</span>
+<span class="text-white/40 text-xs">Fine Dining</span>
+</li>
+<li class="flex justify-between items-center border-b border-white/5 pb-2">
+<span class="text-white">中區舊城市場</span>
+<span class="text-white/40 text-xs">Traditional</span>
+</li>
+<li class="flex justify-between items-center border-b border-white/5 pb-2">
+<span class="text-white">西區文創茶館</span>
+<span class="text-white/40 text-xs">Tea / Art</span>
+</li>
+</ul>
+<a href="https://www.google.com/maps/search/?api=1&query=24.1477,120.6736" target="_blank" rel="noopener noreferrer" class="block text-center mt-6 w-full py-3 border border-red-600 text-red-600 font-label-caps hover:bg-red-600 hover:text-white transition-all">
+                    開啟導航
+                </a>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-black border-t border-white/10 flex flex-col items-center gap-8 py-20 px-12 w-full">
+<div class="text-xl font-bold text-red-600 font-headline-md">台中意 (Taichung-E)</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg w-full max-w-6xl text-center md:text-left">
+<div>
+<h5 class="font-label-caps text-white mb-4">位置</h5>
+<p class="font-body-md text-white/40">
+                    台中市西屯區歌劇院路 88 號<br/>
+                    (鄰近臺中國家歌劇院)
+                </p>
+</div>
+<div class="text-center">
+<h5 class="font-label-caps text-white mb-4">聯繫</h5>
+<p class="font-body-md text-white/40">
+                    +886 4 2345 6789<br/>
+                    service@taichung-e.com
+                </p>
+</div>
+<div class="md:text-right">
+<h5 class="font-label-caps text-white mb-4">跟隨</h5>
+<div class="flex justify-center md:justify-end gap-6 text-white/40">
+<span class="material-symbols-outlined cursor-pointer hover:text-red-600 transition-colors">camera</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-red-600 transition-colors">share</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-red-600 transition-colors">mail</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap justify-center gap-12 mt-12 border-t border-white/5 pt-12 w-full font-serif text-xs tracking-widest uppercase">
+<a class="text-white/40 hover:text-red-600 transition-colors" href="/contact">Contact</a>
+<a class="text-white/40 hover:text-red-600 transition-colors" href="/press">Press</a>
+<a class="text-white/40 hover:text-red-600 transition-colors" href="/terms">Terms</a>
+<a class="text-white/40 hover:text-red-600 transition-colors" href="/privacy">Privacy</a>
+</div>
+<p class="font-serif text-xs tracking-widest uppercase text-white/20 mt-8">
+            © 2024 台中意 (Taichung-E). Cinematic Gastronomy.
+        </p>
+</footer>
+<!-- Lightbox Overlay (Simulated) -->
+<div class="fixed inset-0 z-[100] bg-black/95 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-500 p-margin-page" id="lightbox">
+<button class="absolute top-10 right-10 text-white hover:text-red-600 transition-colors">
+<span class="material-symbols-outlined text-4xl">close</span>
+</button>
+<div class="max-w-5xl w-full h-full flex flex-col items-center justify-center">
+<img alt="Enlarged view" class="max-h-[819px] w-auto object-contain border border-white/10" data-alt="enlarged high resolution photo of gourmet dish in high contrast lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcSGUuSJcK_RwrDWgJACE5Rr2NxYhilUwu6_10wM6pXkrdxjfetjTF9wBSSNCQkQ6GyA6N68Uqt4I94sk7wZC7svGX1zR3zTDJN10XJpdqx04XKutmOUwBC-6A3fCP_eSrpZDoEQtMSt3yNhec3VKn_Th_Ek3JLM3hIFcudGQvzPeGeGvnOSs0Argq_L0P641pXm74GiM6U0o_9pRhzk3hnYPCG7o6pRMB8_4sVmDjVQF_7A23G9G04EIXgDttzp3kk1wLqkllRdw"/>
+<div class="mt-8 text-center">
+<h4 class="font-headline-md text-red-600 mb-2">太陽餅的藝術</h4>
+<p class="font-body-md text-white/60">細膩層次的背後，是傳承百年的職人手感。</p>
+</div>
+</div>
+</div>
+</body></html>
